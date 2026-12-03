@@ -1,0 +1,5 @@
+$ rm -rf /tmp/av && mkdir /tmp/av && cp -r figure /tmp/av/ && (cd /tmp/av && node figure/v2/check-model.mjs >/dev/null && node figure/v2/measure.mjs >/dev/null 2>&1 && python3 -c "import json;b=json.load(open('figure/v2/measure-output.json'));assert not b['errors'];[(lambda w:(abs(w['measuredBpm']-w['theoryBpm'])<0.5 or (_ for _ in ()).throw(AssertionError(k))))(b[k]) for k in ('startWindow','explodedWindow')]") && echo ANATOMY OK
+
+ANATOMY OK
+
+[exit code 0]

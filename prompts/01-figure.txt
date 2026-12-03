@@ -1,0 +1,3 @@
+Use the anatomy skill to make me a first draft of an interactive mechanical metronome: a small wooden plinth, a pendulum arm with a sliding weight that I can drag up and down the arm, ticking at 120 beats per minute at the start. Dragging the weight must change the swing and a live tempo readout. One standalone HTML file, light theme, smallest figure scope first, no extended polish yet. Build it under figure/ and tell me which file to open.
+
+Then check it in headless Chrome yourself: open the page, read the tempo readout, measure how fast the pendulum actually swings over about ten seconds (sample the arm's angle from the page), drag or set the weight to a new position and measure again. Report the numbers you measured and anything that did not match.
